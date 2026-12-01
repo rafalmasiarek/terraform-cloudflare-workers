@@ -5,7 +5,7 @@
 ### Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.5.0 |
 | <a name="requirement_cloudflare"></a> [cloudflare](#requirement\_cloudflare) | >= 5.18.0 |
 | <a name="requirement_null"></a> [null](#requirement\_null) | >= 3.2.1 |
@@ -17,7 +17,7 @@ No modules.
 ### Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [cloudflare_workers_cron_trigger.this](https://registry.terraform.io/providers/cloudflare/cloudflare/latest/docs/resources/workers_cron_trigger) | resource |
 | [cloudflare_workers_route.this](https://registry.terraform.io/providers/cloudflare/cloudflare/latest/docs/resources/workers_route) | resource |
 | [cloudflare_workers_script.this](https://registry.terraform.io/providers/cloudflare/cloudflare/latest/docs/resources/workers_script) | resource |
@@ -28,7 +28,7 @@ No modules.
 ### Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_account_id"></a> [account\_id](#input\_account\_id) | Cloudflare account ID where the Worker script will be deployed. | `string` | n/a | yes |
 | <a name="input_compatibility_date"></a> [compatibility\_date](#input\_compatibility\_date) | Compatibility date for the Worker runtime in YYYY-MM-DD format. | `string` | n/a | yes |
 | <a name="input_content_file"></a> [content\_file](#input\_content\_file) | Path to the built Worker entry file. Use this for provider/API deployment mode. | `string` | `null` | no |
@@ -50,7 +50,7 @@ No modules.
 ### Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_deployment_mode"></a> [deployment\_mode](#output\_deployment\_mode) | Deployment mode selected by the module: 'api', 'wrangler', or 'invalid'. |
 | <a name="output_id"></a> [id](#output\_id) | Cloudflare Worker script ID returned by the provider in API deployment mode, or null in Wrangler deployment mode. |
 | <a name="output_name"></a> [name](#output\_name) | Name of the deployed Cloudflare Worker script. |
